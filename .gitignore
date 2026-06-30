@@ -1,0 +1,18 @@
+# Go build outputs
+/bin/
+/goserver
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Test and coverage artifacts
+coverage.out
+*.coverprofile
+
+# Local tool caches
+.cache/
+.cover/
