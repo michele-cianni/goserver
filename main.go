@@ -17,7 +17,7 @@ func main() {
 		Handler: 	m,
 		Addr:		":" + port,
 		WriteTimeout: 	30 * time.Second,
-		ReadTimemout:	30 * time.Second,
+		ReadTimeout:	30 * time.Second,
 	}
 	
 	// this blocks forever, until the server
